@@ -1,4 +1,4 @@
-## Hi there 👋
+## this is for android user sport evry android you can use it to unlock ur phone and root and moor stuff  for experiments
 
 <!--
 **thijsstech/thijsstech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
